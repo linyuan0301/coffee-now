@@ -1,0 +1,19 @@
+{
+  "name": "coffee-now",
+  "version": "1.0.0",
+  "description": "根据你的状态和手边器具，推荐最合适的咖啡方案",
+  "main": "index.js",
+  "bin": {
+    "coffee-now": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "license": "MIT"
+}
